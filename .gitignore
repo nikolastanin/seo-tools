@@ -1,0 +1,4 @@
+output/
+*.txt
+!*.txt.example
+__pycache__/
